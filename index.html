@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rock Identifier</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Rock Identifier</h1>
+    <p>Describe your rock below and we'll suggest matches</p>
+  </header>
+
+  <main>
+    <section id="input-view" class="panel">
+      <h2>Describe Your Rock</h2>
+      <label>Color(s)</label>
+      <input id="input-color" placeholder="e.g., gray, pink, black" />
+
+      <label>Texture</label>
+      <input id="input-texture" placeholder="e.g., grainy, glassy, smooth" />
+
+      <label>Hardness</label>
+      <select id="input-hardness">
+        <option value="">Select hardness</option>
+        <option value="very soft">Very Soft</option>
+        <option value="soft">Soft</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+        <option value="very hard">Very Hard</option>
+      </select>
+
+      <label>Weight</label>
+      <select id="input-weight">
+        <option value="">Select weight</option>
+        <option value="light">Light</option>
+        <option value="medium">Medium</option>
+        <option value="heavy">Heavy</option>
+      </select>
+
+      <label>Special Features</label>
+      <textarea id="input-features" placeholder="e.g., fossils, holes, bands, visible crystals"></textarea>
+
+      <div class="actions">
+        <button id="find-btn" class="purple-btn">Find My Rock</button>
+        <button id="show-rocks-btn" class="all-rock-btn">Show All Rocks</button>
+        <button id="reset-btn" class="ghost-btn">Reset</button>
+      </div>
+
+    <section id ="author" class="panel">
+      <h2>Created by Hannah Vosteen - 2025</h2>
+      <h3>I am a Student at Auburn University and enjoy creating different projects that are exctiing for users and also display my skills.</h3>
+      <h3>All the starting pictures I found online plus all the information, I hope one day to add my own rocks to this site to display my love for neat rocks that this world has given us.</h3>
+      <h4>If needing a reference for the images, I chose the first image I saw once I looked up the rock. I hope to delete the images used and have just rocks of my own.</h4>
+      <h3>If you have any questions or would like to connect with me please reach out on <a href="https://www.linkedin.com/in/hannah-vosteen" target="_blank">LinkedIn</a>!</h3>
+      <h3>For this project I taught myself basic html, JavaScript, and css. Each of these different languages brought me struggles that I overcame to create this project. This entire Project was coded in Visual Studio Code.</h3>
+      <h3>My thoughts for this project started when I collect rocks for myself and I wonder what rocks I have. This gave me the idea that I can help myself and others with this Project. As I grow with my abilities, so will my Projects.</h3>
+      <h3>Thank you for visiting my Rock Identifier, I enjoyed creating this for you!</h3>
+    </section>
+
+    <section id="References" class="panel">
+      <h2>References</h2>
+      <h3>All images and information were found from the following sources:</h3>
+      <ul>
+        <li><a href="https://geology.com/rocks/" target="_blank">Geology.com - Rocks</a></li>
+        <li><a href="https://www.britannica.com/science/rock-geology" target="_blank">Britannica - Rock (Geology)</a></li>
+        <li><a href="https://www.nps.gov/articles/000/geology-of-the-national-parks.htm" target="_blank">National Park Service - Geology of the National Parks</a></li>
+        <li><a href="https://www.usgs.gov/" target="_blank">U.S. Geological Survey (USGS)</a></li>
+        <li><a href="https://www.khanacademy.org/science/earth-science/rock-cycle" target="_blank">Khan Academy - Rock Cycle</a></li>
+        <li><a href="https://www.minerals.net/" target="_blank">Minerals.net</a></li>
+        <li><a href="https://www.sciencedirect.com/topics/earth-and-planetary-sciences/rock" target="_blank">ScienceDirect - Rock</a></li>
+        <li><a href="https://www.nature.com/subjects/rocks" target="_blank">Nature - Rocks</a></li>
+        <li><a href="https://www.geosociety.org/" target="_blank">Geological Society of America</a></li>
+        <li><a href="https://www.rocksandminerals.com/" target="_blank">Rocks & Minerals Magazine</a></li>
+        <li><a href="https://www.amnh.org/research/paleontology" target="_blank">American Museum of Natural History - Paleontology</a></li>
+        <li><a href="https://www.nationalgeographic.com/science/article/rocks" target="_blank">National Geographic - Rocks</a></li>
+        <li><a href="https://www.livescience.com/37715-rocks.html" target="_blank">Live Science - Rocks</a></li>
+        <li><a href="https://wikipedia.org" target="_blank">Wikipedia - Rock</a></li>
+      </ul>
+    </section>
+        </section>
+
+
+    <section id="results-view" class="panel hidden">
+      <h2>Possible Matches</h2>
+      <div id="matches-list"></div>
+      <div class="actions">
+        <button id="none-btn" class="danger-btn">None Match — Add More Details</button>
+        <button id="back-to-input" class="ghost-btn">Back to Input</button>
+      </div>
+    </section>
+
+    <section id="final-view" class="panel hidden">
+      <h2 id="final-title">Rock Identified</h2>
+      <div id="final-card"></div>
+
+
+
+      <div class="actions">
+        <button id="identify-another" class="purple-btn">Identify Another Rock</button>
+      </div>
+    </section>
+
+
+
+    <!-- New section to display all rock cards -->
+    <section id="all-rocks-view" class="panel hidden">
+      <div class="all-rocks-header">
+        <h2>All Rocks in Database</h2>
+        <h3>Browse through all the rocks we have information on.</h3>
+        <h4>Total Rocks in Database to search through: 50 </h4>
+        <button id="back-from-all" class="ghost-btn">Back</button>
+      </div>
+      <div id="all-rocks-list">
+      </div>
+    </section>
+  </main>
+
+
+<!-- Modal for detailed rock view -->
+
+<script type="module" src="rock.js"></script>
+<script type="module" src="popuprock.js"></script>
+<script type="module" src="allRocks.js"></script>
+<script type="module" src="script.js"></script>
+
+
+<!-- Rock Modal -->
+<div id="rock-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-modal" class="close-btn">&times;</span>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+
+</body>
+</html>
